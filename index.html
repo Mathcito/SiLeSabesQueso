@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Si Le Sabes - Quesos Artesanales</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Encabezado -->
+   <header class="navbar navbar-expand-lg navbar-dark bg-dark shadow-lg py-3" style="border-radius: 20px;">
+    <div class="container">
+        <a class="navbar-brand" href="#">
+            <img src="images/LogoNuevo.png" alt="Si Le Sabes Logo" style="width: 120px;">
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item">
+                    <a class="nav-link text-white fw-bold fs-5" href="#productos">Productos</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link text-white fw-bold fs-5" href="#historia">Nuestra Historia</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link text-white fw-bold fs-5" href="#contacto">Contacto</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+    <div class="d-flex justify-content-end p-3">
+    <button class="btn btn-outline-warning me-3" data-bs-toggle="modal" data-bs-target="#loginModal">Iniciar sesión</button>
+    <button class="btn btn-warning" data-bs-toggle="modal" data-bs-target="#registerModal">Registrarse</button>
+</div>
+</header>
+    <!-- Imagen de fondo hero -->
+    <section id="hero" class="d-flex justify-content-center align-items-center text-center text-white" style="background-image: url('images/fondo.jpg'); background-size: cover; background-position: center; height: 600px;">
+        <div class="bg-dark bg-opacity-50 p-5 rounded">
+            <h1 class="display-4">Los Mejores Quesos Artesanales</h1>
+            <p class="lead">Directamente de nuestra granja a tu mesa, frescos y 100% naturales.</p>
+            <a href="#productos" class="btn btn-warning btn-lg">Explora Nuestros Quesos</a>
+        </div>
+    </section>
+</div>
+
+    <!-- Productos destacados -->
+    <section id="productos" class="py-5 text-center">
+    <div class="container">
+        <h2 class="mb-5">Nuestros Quesos Destacados</h2>
+        <div class="row">
+            <!-- Queso Fresco -->
+            <div class="col-md-4">
+                <div class="card mb-4 shadow-sm">
+                    <img src="images/queso 2.jpg" class="card-img-top img-fluid" alt="Queso Fresco">
+                    <div class="card-body">
+                        <h5 class="card-title">Queso Fresco</h5>
+                        <p class="card-text">Un queso fresco ideal para tus platillos.</p>
+                        <!-- Botón para abrir el modal -->
+                        <button class="btn btn-warning" data-bs-toggle="modal" data-bs-target="#quesoFrescoModal">Ver más</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Queso Oaxaca -->
+            <div class="col-md-4">
+                <div class="card mb-4 shadow-sm">
+                    <img src="images/Oaxaca.jpg" class="card-img-top img-fluid" alt="Queso Oaxaca">
+                    <div class="card-body">
+                        <h5 class="card-title">Queso Oaxaca</h5>
+                        <p class="card-text">El famoso queso hilado de Oaxaca, ideal para la cocina mexicana.</p>
+                        <!-- Botón para abrir el modal -->
+                        <button class="btn btn-warning" data-bs-toggle="modal" data-bs-target="#quesoOaxacaModal">Ver más</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Queso Añejo -->
+            <div class="col-md-4">
+                <div class="card mb-4 shadow-sm">
+                    <img src="images/Añejo.jpg" class="card-img-top img-fluid" alt="Queso Añejo">
+                    <div class="card-body">
+                        <h5 class="card-title">Queso Añejo</h5>
+                        <p class="card-text">Queso añejo con sabor fuerte y delicioso.</p>
+                        <!-- Botón para abrir el modal -->
+                        <button class="btn btn-warning" data-bs-toggle="modal" data-bs-target="#quesoAnejoModal">Ver más</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Modal de Iniciar Sesión -->
+<div class="modal fade" id="loginModal" tabindex="-1" aria-labelledby="loginModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered" style="max-width: 400px;"> <!-- Modal más pequeño y centrado -->
+        <div class="modal-content" style="border-radius: 8px; box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.2);">
+            <div class="modal-header">
+                <h5 class="modal-title" id="loginModalLabel" style="font-size: 1.25rem; font-weight: bold; color: #333;">Iniciar Sesión</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <form>
+                    <div class="mb-3">
+                        <label for="emailLogin" class="form-label">Correo Electrónico</label>
+                        <input type="email" class="form-control" id="emailLogin" placeholder="Correo Electrónico" required>
+                    </div>
+                    <div class="mb-3">
+                        <label for="passwordLogin" class="form-label">Contraseña</label>
+                        <input type="password" class="form-control" id="passwordLogin" placeholder="Contraseña" required>
+                    </div>
+                    <button type="submit" class="btn btn-warning w-100" style="border-radius: 30px; padding: 10px 0;">Iniciar sesión</button> <!-- Botón con borde más redondeado -->
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Modal de Registro -->
+<div class="modal fade" id="registerModal" tabindex="-1" aria-labelledby="registerModalLabel" aria-hidden="true">
+    <div class="modal-dialog">
+        <div class="modal-content" style="border-radius: 15px; box-shadow: 0px 5px 15px rgba(0, 0, 0, 0.1);">
+            <div class="modal-header" style="border-bottom: 2px solid #ccc;">
+                <h5 class="modal-title" id="registerModalLabel" style="font-size: 1.5rem; font-weight: bold; color: #333;">Registrarse</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <form>
+                    <div class="mb-3">
+                        <label for="nameRegister" class="form-label">Nombre Completo</label>
+                        <div class="input-group">
+                            <span class="input-group-text" id="nameRegisterIcon"><i class="bi bi-person"></i></span>
+                            <input type="text" class="form-control" id="nameRegister" placeholder="Nombre Completo" required>
+                        </div>
+                    </div>
+                    <div class="mb-3">
+                        <label for="emailRegister" class="form-label">Correo Electrónico</label>
+                        <div class="input-group">
+                            <span class="input-group-text" id="emailRegisterIcon"><i class="bi bi-envelope"></i></span>
+                            <input type="email" class="form-control" id="emailRegister" placeholder="Correo Electrónico" required>
+                        </div>
+                    </div>
+                    <div class="mb-3">
+                        <label for="passwordRegister" class="form-label">Contraseña</label>
+                        <div class="input-group">
+                            <span class="input-group-text" id="passwordRegisterIcon"><i class="bi bi-lock"></i></span>
+                            <input type="password" class="form-control" id="passwordRegister" placeholder="Contraseña" required>
+                        </div>
+                    </div>
+                    <button type="submit" class="btn btn-warning btn-lg w-100" style="border-radius: 50px;">Registrarse</button>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Modal Queso Fresco -->
+<div class="modal fade" id="quesoFrescoModal" tabindex="-1" aria-labelledby="quesoFrescoModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content" style="border-radius: 15px; box-shadow: 0px 5px 15px rgba(0, 0, 0, 0.1); background-color: #f9f9f9;">
+            <div class="modal-header" style="border-bottom: 2px solid #ccc;">
+                <h5 class="modal-title" id="quesoFrescoModalLabel" style="font-size: 1.5rem; font-weight: bold; color: #333;">Queso Fresco</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <h6 style="font-size: 1.2rem; font-weight: bold; color: #555;">Descripción:</h6>
+                <p style="font-size: 1rem; color: #777;">El queso fresco es un queso suave, cremoso y de sabor delicado, ideal para acompañar una gran variedad de platillos tradicionales mexicanos.</p>
+                <hr>
+                <h6 style="font-size: 1.2rem; font-weight: bold; color: #555;">Modo de Preparación:</h6>
+                <p style="font-size: 1rem; color: #777;">Este queso se elabora con leche fresca y cuajo natural. Es un proceso artesanal que involucra la coagulación de la leche, seguido de la salazón y el moldeado en pequeñas piezas.</p>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-warning" data-bs-dismiss="modal" style="border-radius: 50px; padding: 10px 20px;">Cerrar</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Modal Queso Oaxaca -->
+<div class="modal fade" id="quesoOaxacaModal" tabindex="-1" aria-labelledby="quesoOaxacaModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content" style="border-radius: 15px; box-shadow: 0px 5px 15px rgba(0, 0, 0, 0.1); background-color: #f9f9f9;">
+            <div class="modal-header" style="border-bottom: 2px solid #ccc;">
+                <h5 class="modal-title" id="quesoOaxacaModalLabel" style="font-size: 1.5rem; font-weight: bold; color: #333;">Queso Oaxaca</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <h6 style="font-size: 1.2rem; font-weight: bold; color: #555;">Descripción:</h6>
+                <p style="font-size: 1rem; color: #777;">Originario del estado de Oaxaca, este queso es conocido por su textura hilada, que se obtiene al estirar la masa de queso mientras aún está caliente. Es perfecto para fundir.</p>
+                <hr>
+                <h6 style="font-size: 1.2rem; font-weight: bold; color: #555;">Modo de Preparación:</h6>
+                <p style="font-size: 1rem; color: #777;">Se elabora a partir de leche de vaca, que se calienta, coagula y se estira para formar hilos largos, después se moldea en bolas o trenzas.</p>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-warning" data-bs-dismiss="modal" style="border-radius: 50px; padding: 10px 20px;">Cerrar</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Modal Queso Añejo -->
+<div class="modal fade" id="quesoAnejoModal" tabindex="-1" aria-labelledby="quesoAnejoModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content" style="border-radius: 15px; box-shadow: 0px 5px 15px rgba(0, 0, 0, 0.1); background-color: #f9f9f9;">
+            <div class="modal-header" style="border-bottom: 2px solid #ccc;">
+                <h5 class="modal-title" id="quesoAnejoModalLabel" style="font-size: 1.5rem; font-weight: bold; color: #333;">Queso Añejo</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <h6 style="font-size: 1.2rem; font-weight: bold; color: #555;">Descripción:</h6>
+                <p style="font-size: 1rem; color: #777;">El queso añejo es un queso curado que ha sido madurado durante un largo período de tiempo, lo que le da un sabor fuerte y robusto. Es muy utilizado en platillos de alta cocina y en guisos.</p>
+                <hr>
+                <h6 style="font-size: 1.2rem; font-weight: bold; color: #555;">Modo de Preparación:</h6>
+                <p style="font-size: 1rem; color: #777;">Se elabora a partir de leche de vaca o cabra, y se madura durante meses para lograr una textura firme y un sabor intenso. Se cuaja, se sala y se prensa, después se deja madurar en condiciones controladas.</p>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-warning" data-bs-dismiss="modal" style="border-radius: 50px; padding: 10px 20px;">Cerrar</button>
+            </div>
+        </div>
+    </div>
+</div>
+   
+    <!-- Historia -->
+    <section id="historia" class="py-5 bg-light text-center">
+    <div class="container">
+        <h2 class="mb-4">Sobre Nosotros</h2>
+        <p class="lead">En <strong>Si Le Sabes Quesos</strong>, nuestra pasión por el queso artesanal comienza en el corazón de nuestras granjas, donde trabajamos con el más alto respeto por la naturaleza y las tradiciones que han pasado de generación en generación.</p>
+        <p>Elaboramos cada uno de nuestros quesos con ingredientes frescos, utilizando métodos tradicionales que garantizan un sabor incomparable. Nuestra producción se basa en el respeto por el proceso natural del queso, permitiendo que cada pieza cuente una historia de dedicación, cuidado y amor por la gastronomía mexicana.</p>
+        <p><strong>¡Te invitamos a conocer nuestros quesos y a unirte a nuestra historia de sabor auténtico y artesanal!</strong></p>
+        <img src="images/Preparacion.jpg" alt="Preparación de Queso" class="img-fluid mt-4" style="max-width: 80%; height: auto;">
+    </div>
+</section>
+    <!-- Contacto -->
+   <section id="contacto" class="py-5 bg-light">
+    <div class="container text-center">
+        <h2 class="mb-4" style="font-size: 2rem; font-weight: bold; color: #333;">Contáctanos</h2>
+        <p class="lead mb-5">Si tienes alguna pregunta o quieres saber más sobre nuestros quesos, no dudes en ponerte en contacto con nosotros.</p>
+        
+        <form action="#" method="POST" class="row justify-content-center">
+            <!-- Nombre -->
+            <div class="col-md-6 mb-3">
+                <div class="input-group">
+                    <span class="input-group-text" id="name-icon"><i class="bi bi-person"></i></span>
+                    <input type="text" class="form-control" placeholder="Tu Nombre" aria-label="Tu Nombre" required>
+                </div>
+            </div>
+            <!-- Correo Electrónico -->
+            <div class="col-md-6 mb-3">
+                <div class="input-group">
+                    <span class="input-group-text" id="email-icon"><i class="bi bi-envelope"></i></span>
+                    <input type="email" class="form-control" placeholder="Tu Email" aria-label="Tu Email" required>
+                </div>
+            </div>
+            <!-- Mensaje -->
+            <div class="col-md-6 mb-3">
+                <textarea class="form-control" placeholder="Tu Mensaje" rows="4" required></textarea>
+            </div>
+            <!-- Enviar -->
+            <div class="col-md-6">
+                <button type="submit" class="btn btn-warning btn-lg" style="border-radius: 50px; padding: 10px 30px;">Enviar</button>
+            </div>
+        </form>
+    </div>
+</section>
+<!-- Pie de Página -->
+<footer class="bg-dark text-white text-center py-3">
+    <div class="container">
+        <p style="font-size: 1rem; color: #f1f1f1;">&copy; 2026 <strong>Si Le Sabes Quesos</strong>. Todos los derechos reservados.</p>
+    </div>
+</footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
